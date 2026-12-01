@@ -1,0 +1,36 @@
+📅 2026년 12월 01일
+
+📊 주요 금융 지표
+- USD/KRW: 1,327.60 원
+- KOSPI: 5,284.58 (+1.21%)
+- NASDAQ: 24,479.21 (+1.45%)
+- Google: 295.16 (+7.35%)
+- Apple: 354.00 (-1.27%)
+- Microsoft: 487.20 (-1.15%)
+- QQQM: 270.85 (+1.04%)
+
+🇰🇷 국내 증시
+- <a href="https://www.fnnews.com/news/202612011834379225">86조 규모 ETF 종목 대이동…연말 증시수급 ‘변수’ 급부상</a>
+- <a href="https://www.sedaily.com/article/20121470?ref=naver">[여명] 금융위원장은 어디 있나</a>
+- <a href="https://www.cbci.co.kr/news/articleView.html?idxno=632364">가온전선 주가 1.43% 상승…25만원선 촉각, 엔비디아 반등 속 AI 투자 향...</a>
+- <a href="https://www.kfenews.co.kr/news/articleView.html?idxno=669179">5대 은행 가계대출, 두 달 연속 2.8조원↑</a>
+- <a href="https://www.incheonilbo.com/news/articleView.html?idxno=1338302">돌아온 5000피…&#x27;증안펀드&#x27; 시장 변동성 잡을까</a>
+- <a href="http://coinreaders.com/274860">비트코인 과매도 탈출…데드크로스는 폭락 신호일까, 바닥 확인 신호일...</a>
+- <a href="https://www.industrynews.co.kr/news/articleView.html?idxno=90597">은행권 예금금리 줄줄이 인상…최고 연 8% 적금까지 등장</a>
+
+🇺🇸 해외 증시
+- <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPR1d3RWtWcU1PcDB1ZGVrUTc0Z2MxQmFQRHVfYnhacmZyWWxjWFJTXzBJODIxeTY0bS1vSlNRaXl0N3lVbDVLcnFzNDVwSGRVenlCeEE2a1pMRmdvNElzemd6QkhsU2VZYzhWcG85eHl4XzJMMnRUYXFMRzVyLXl6Q29FekN2YXVuLThGdVpsZnd3anpEc2d4SjZn?oc=5">Markets News, Nov. 30, 2026: Nasdaq, S&amp;P 500 Surge to Start Week as Market Extends AI Rally; Major Indexes Post Losses for November - Investopedia</a>
+- <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXpmd3BvWnRZYTFBcy1WdTA5b2V3ejlmbjR6Q2tWdXkzVHlFRHFYRjVIQ25EZW9KVUFBRlpEMzRXZ3hjM3hzQTNpYVA0eFd1dEJpUVRGRzNQYk1BSnlibUpyRGlEbU0zLW1RaUh5REJXUXJyVk52RXVIaS14ZjJtZzg1X1NrRUJnSWJHREZxS2MyR3NRNWMyRFRNRFA?oc=5">Intel Stock Fell Again in November. History Says What December Usually Brings. - Yahoo Finance</a>
+- <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUxubEtZZUx4YjZYVGFwRmpoTFB3bmVnS3ZEWHRKckZwWnNtczdTa2lmS0h0a3Q4bzN3LWRRajBnTDZCRFhQd0FDRWE5OXpfZGZHeGU5NkZqNFZ3Vk9lTlFuQlVTOW5QYTBCeUN6bTRpWXJUZ0pFMXF4bVZKRUVaWXVpdFAyOW5DNmF0SDRsblNUME1yZ0hPYWtEM2JNOW1DVDh0TTJqak5pZU55enVaR0EybnQ4bExiR1VTSkVkQ1pJeDJySmVhZzJyYmNpNTVwUDcyREd0UjhCUEE?oc=5">President Donald Trump&#x27;s Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions - The Motley Fool</a>
+- <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw?oc=5">Nigeria&#x27;s Dangote oil refinery to list shares after Africa&#x27;s largest-ever IPO - Reuters</a>
+- <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOMHBkTlFOR3NvTndZZ2JBMmFua2ttcURWb2d6c2FuRElvMm9xMWtQcm5fSS1YcWg2VEhHbGlpbUFpSVpEM2F3NXBZS21KVEk4UXJOZHk3eVFfNzFpblA3dlFab2NTcDBDaGRRSm5TeTZjSWxSTEI0Z2doVFdmVTRZNS04NWF2WU9jWXk5dTREU2FmaEU5aGtpUE9VZHBwUQ?oc=5">The Federal Reserve sends a troubling signal to S&amp;P 500 investors - Yahoo Finance</a>
+- <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUVtdUxhTWFUaTJiOE1MNWZEb3ZEVl9CclZIbEpsVDZFSE5sNnNIWHQtaDhKdkNXVy1KNDRrb21yYlp5LTlUdVZ5NHJOVDU2MklXV1hsTGhGTmx4TWxZTV9wT1VuUUVKZVVfcGlXdmk1M2IwUmc1SWRFUG9Ic0FyeXRRRm94OXpxVEk3ckZMaDFCTTJYb2c?oc=5">Federal Reserve sends strong signal to stock market investors - TheStreet</a>
+- <a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNXVXdWNFNnlKQV9SaXphWlZhak9NZVlZaGxsb05GOFlHRm5JZG5TOFlvYUFnT2gxVDcxTUJqVDJHR2gyX1VBbUV1bTVMMEhySW5fY19ydEZ3NThRVWVaalRfQmZUNDRLWC1IdG5DOFo5WEROMF91VmZCNm9oTEpiY2FXZ1VQdkIybnJZZzdUdWFJeVdwMG9GdGI1MU5UOWZyUDA5d1hkRE8zcFBiWi1uVHp0Sm1Va25rSUlONEVNV2tubklRbVFSZHpEam4xOEZtcmRId2pFRFIyTnBqQzlTajJHR1lzdTdseWtJ?oc=5">The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - The Motley Fool</a>
+
+📰 정치/사회
+- <a href="https://www.namdonews.com/news/articleView.html?idxno=931033">광주미래차진흥원·환경공단 수장 후보 &#x27;적격&#x27;</a>
+- <a href="https://www.joongdo.co.kr/web/view.php?key=20261201010000499">세종 행정수도법 3일 논의도 불발…국힘 반대에 안건 제외</a>
+- <a href="http://www.jndn.com/article.php?aid=1796117715444186094">통합특별시의회 “800조 반도체, 대통령님 감사합니다”</a>
+- <a href="https://www.namdonews.com/news/articleView.html?idxno=931032">한국발전 유치 지역별 경쟁 격화…전남광주, 대응 전략 마련 시급</a>
+- <a href="https://www.kyeonggi.com/article/20261201580443">정부 ‘인천 GTX-B 청학역’ 건설비 떠넘기기…법 국비 50% 및 완공 후 국...</a>
+- <a href="https://www.seoul.co.kr/news/society/education-news/2026/12/01/20261201500298?wlog_tag3=naver">[속보] 분당 모 초교서 “김일성·김정일 생일 알아봅시다” 태양절 교...</a>
