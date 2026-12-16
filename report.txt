@@ -1,0 +1,36 @@
+📅 2026년 12월 16일
+
+📊 주요 금융 지표
+- USD/KRW: 1,340.71 원
+- KOSPI: 5,039.69 (-1.78%)
+- NASDAQ: 23,308.75 (-1.18%)
+- Google: 266.59 (-0.84%)
+- Apple: 332.67 (-1.77%)
+- Microsoft: 428.19 (-2.66%)
+- QQQM: 260.22 (-1.33%)
+
+🇰🇷 국내 증시
+- <a href="https://www.ajunews.com/view/20261216145158437">[국민투자상품 ETF의 추락] 83% 오른 K 반도체·55% 빠진 美 드론…ETF 수...</a>
+- <a href="http://www.hansbiz.co.kr/news/articleView.html?idxno=895067">[마켓H] 글로벌 금융주 동반 약세…국내 은행주 펀더멘털은 이상 없다</a>
+- <a href="https://www.fnnews.com/news/202612161811391323">&#x27;기금형 퇴직연금&#x27; 출사표… 민간 위탁땐 운용업계 지각변동 [국민연금...</a>
+- <a href="https://www.dt.co.kr/article/12101034?ref=naver">[사설] 李 지지율 20%대로 추락… 민심 경고 심각히 받아들여야</a>
+- <a href="https://www.dt.co.kr/article/12101031?ref=naver">[논설실의 서가] 실전으로 알려주는 워런 버핏식 가치투자법</a>
+- <a href="https://biz.sbs.co.kr/article_hub/20000353257?division=NAVER">불안한 5천피 줄다리기…연말 3천피 vs. 5천피 바닥론</a>
+- <a href="https://www.hankyung.com/article/2026121646031">수출업체 弗 매도 줄자 이틀 새 30원 오른 환율</a>
+
+🇺🇸 해외 증시
+- <a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQkNqX2JfdGpHY2o1Ym1LTmRNZFVsV05LMHM0OFJXbFc1SWdiYkNhdm5EaFhnUmFKd0ZCWVJpUl9FTTdockpyYXpzNEx2dUltbDZfNjhZU18wWWo1T0FlRlhsbVlfSGRPY1pzVWNtM09Na2pOaE56RnA1SGxnTWFQd3pSaEFYQlhqbFFOUWIybjY4ZG40eUtUNXZRU19xajdhNjM0Tmxpa2dZcVRFMzh1b2hMQWhPbU9adDNHSzZuUkYtYTV6aWM3MlY2MlNBdnVkX2FUNGtsdXlqQmNKOElUMGFvN1kyWF9kWTZqR1cwUS1ZdUc2d3c?oc=5">Stock market today: Dow erases 2026 gains, S&amp;P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets - Yahoo Finance</a>
+- <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVZrZE1IRXZQM0dxbFI5ZVMzQ1BfMEUyTXZXMnVLLVNlNmVnaWNqQjNQMmxqZ0VSWUlIV1kxQlRmaFpLekllSzVxTV9NazlRNmdWRGRQWlRWR0xRRTJmWG5SdUZUOG9WWXM5aXFxS0tpeDF2TXQwQWlHcmFHNzZYZ29MVzlRaDE3Rk9XT1N3cW9Wa1pXVjExWENOcWw?oc=5">Nvidia Stock Must Double, and Retail Investors Expect a Long Wait - Yahoo Finance</a>
+- <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa2lkU2RlYWtpaUo3aGZ3dXA0bGlUcUk2YXU4RGxRTWtYYTRqb3B3QXFvLUZBZlNaRU9GM2VEOFhvVTA2Qy1LOU1HOUk4R1JWRzFuMWRpbHBxb2oxSDVMS1I4M2t5OVR2QjNDcDE5WW9zZkw1cEJZS2lWS2tfb1hnZGZRMUpTVkdpSl9IcmRUdF9tYmxkWEItOE5ENHBXMHd6bFo1VUYwMVlfNFFPMkg4R01QOTM2RXFfYlJZeTY2Rzg?oc=5">Dollar General Is Winning Over Wealthier Shoppers. Is the Stock a Buy Before 2027? - The Motley Fool</a>
+- <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5">Asian stocks struggle as worries over AI, US rates sap sentiment - Reuters</a>
+- <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5">Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing - The New York Times</a>
+- <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ?oc=5">US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns - CNN</a>
+- <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5">Fed&#x27;s Williams says &#x27;some further&#x27; policy tightening likely in 2027 - Reuters</a>
+
+📰 정치/사회
+- <a href="http://www.00news.co.kr/news/articleView.html?idxno=108906">[&#x27;클릭&#x27; 증시] 싸늘해진 G20...러·우 전쟁 갈등만 남아</a>
+- <a href="https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294621&amp;CMPT_CD=P0010&amp;utm_source=naver&amp;utm_medium=newsearch&amp;utm_campaign=naver_news">부천 자유시장에서 만나는 근현대사</a>
+- <a href="https://www.sisaweek.com/news/articleView.html?idxno=239587">이재명 대통령, 20%대 지지율 반전카드</a>
+- <a href="https://www.pointdaily.co.kr/news/articleView.html?idxno=330302">중소기업 절반 이상 &quot;올해 어려웠고, 내년도 비슷할 것&quot;</a>
+- <a href="https://www.ytn.co.kr/_ln/0101_202612161818341895">한동훈 봉변에 &#x27;왜 갔나&#x27; 공방...연대 방식은 고민</a>
+- <a href="https://view.asiae.co.kr/article/2026121617542433719">민형배 &quot;광주 군공항 무안 이전 합의는 신뢰로 만든 성과… 시민들 지지...</a>
